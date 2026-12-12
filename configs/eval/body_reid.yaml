@@ -1,0 +1,17 @@
+# Image ReID benchmarks of Tab. 2 + WebBody test (supp.).
+# The paper numbers come from one run of the original `body_full` evaluation on 7 DDP processes. To reproduce
+# them exactly, keep `emulate_ranks: 7` and the evaluator order below: each evaluator continues the random
+# stream of the previous one (see docs/reproducibility.md). DeepChange and CCVID (image, frame-level) are not
+# reported in the paper but were part of that run, so they stay in the list.
+model_config: configs/model/sapiensid2.yaml
+emulate_ranks: 7
+evaluations:
+  ltcc_test:        {path: '${data_root}/ltcc_test',        evaluation_type: body_ltcc,        color_space: RGB, batch_size: 32, num_workers: 4}
+  prcc_test:        {path: '${data_root}/prcc_test',        evaluation_type: body_prcc,        color_space: RGB, batch_size: 32, num_workers: 4}
+  market_1501_test: {path: '${data_root}/market_1501_test', evaluation_type: body_market_1501, color_space: RGB, batch_size: 32, num_workers: 4}
+  msmt17_test:      {path: '${data_root}/msmt17_test',      evaluation_type: body_msmt17,      color_space: RGB, batch_size: 32, num_workers: 4}
+  webbody_test_25:  {path: '${data_root}/webbody_test/webbody_test_25', evaluation_type: body_wb_test, color_space: RGB, batch_size: 32, num_workers: 4}
+  deepchange_test:  {path: '${data_root}/deepchange_test',  evaluation_type: body_deepchange,  color_space: RGB, batch_size: 32, num_workers: 4}
+  celebreid_test:   {path: '${data_root}/CelebReID_test',   evaluation_type: body_celebreid,   color_space: RGB, batch_size: 32, num_workers: 4}
+  ccda_test:        {path: '${data_root}/ccda_test',        evaluation_type: body_ccda,        color_space: RGB, batch_size: 32, num_workers: 4}
+  ccvid_test:       {path: '${data_root}/ccvid_test',       evaluation_type: body_ccvid,       color_space: RGB, batch_size: 32, num_workers: 4}

@@ -1,0 +1,183 @@
+{
+ "CCPG-end2end-pkl-pad_and_resize": {
+  "files": 8178,
+  "paths": "285d539c11b8d419e96bceded42022870522a6320d229c4a02db02c30f2cd3c6",
+  "pixels": "db25b143d7dc6f7d41af08603ec38fd8a35d243c3068bd6e6c0049713f30f3ae"
+ },
+ "CelebReID_test": {
+  "columns": [
+   "index",
+   "path",
+   "pid",
+   "camid",
+   "clothes_id"
+  ],
+  "labels": "dbd1de207a7d6ce55c2bcf54fa320505c91a04735237783fa2843d3f46cb3263",
+  "meta": "a84cc4e88e49be86d6dd98625e7a65a64fa8cf7e8dcd9fdd259e6fcea8e68be9",
+  "pixels": "a6a411c23fe30906b054c5dd7651385daa56d8c30adcb4d468a4d28e0b9c89ea",
+  "rows": 13978
+ },
+ "ccda_test": {
+  "columns": [
+   "index",
+   "path",
+   "pid",
+   "camid",
+   "clothes_id"
+  ],
+  "labels": "64bc8e2d795d6e0e4d40cf916d638245689468664d9d828264f6177c16867e39",
+  "meta": "3dac5686047fdd890596ca1325ccf1729389c6c1b9497ea19ce707696e10b895",
+  "pixels": "1a1b43fc87fcb4da8ad8cb8c647af8392f38704e0c614f8e776efcb299f209a2",
+  "rows": 1555
+ },
+ "ccvid_test": {
+  "columns": [
+   "index",
+   "path",
+   "pid",
+   "camid",
+   "clothes_id"
+  ],
+  "labels": "1dcade9ca5f8c32f2f7d840838835606a66d753ac4e69cfd9e08b731be829136",
+  "meta": "b94045375683f21c4b0694338a28fee256bf938bc7ba47bd7b711dbf8b94b74e",
+  "pixels": "126d3e714802b8a83967e59d17910a3e2f9b3eb81af4c30ffabc64361ea42458",
+  "rows": 229220
+ },
+ "ccvid_vid_test": {
+  "columns": [
+   "index",
+   "track_id",
+   "path",
+   "pid",
+   "camid",
+   "clothes_id"
+  ],
+  "labels": "3e1c80f58e01f5cfd48486f67d053bf8dfb646b2a3ba21911341ae57a4bff476",
+  "meta": "833ad858f4c63e993171485046ae81c5ee95b9cd76c80a7ab1278aaf39020b7d",
+  "pixels": "8c317c8044650bc04157e2abbd3d0893a6781a3f369db6a01787d12eb502533c",
+  "rows": 243680
+ },
+ "deepchange_test": {
+  "columns": [
+   "index",
+   "path",
+   "pid",
+   "camid",
+   "clothes_id"
+  ],
+  "labels": "c2886df69a587ee85c1d8585640f4c08f294293f4a6201022da80f6a731303e5",
+  "meta": "39e69531bb74ff29419df6225d2fa72bd3a90b5ffe5fea4aabc76c3ef7f3a511",
+  "pixels": "7942f6758069add65f77bbf1a39b0618d4e7f96276e55eab1317f54ed268ae14",
+  "rows": 80483
+ },
+ "facerec_val/agedb_30": {
+  "columns": [
+   "index",
+   "is_same"
+  ],
+  "labels": "83407cddf5b3be07123748aaa7d047a05c6602230424448da53b272748dbf819",
+  "pixels": "f8e2d1c71c84169e22cecbaf887d70c85f08d44fc1dc807f1e17d368d1a1b3b9",
+  "rows": 12000
+ },
+ "facerec_val/calfw": {
+  "columns": [
+   "index",
+   "is_same"
+  ],
+  "labels": "30e476570ff038ec22bdd40bb1680c4ce7f1b6c47a189d0cdbbcf25b82a7dd9c",
+  "pixels": "cd7dd73a8dba33e62f08518481be1e39a3ac3861a6ff655bfea6a27d76556f0a",
+  "rows": 12000
+ },
+ "facerec_val/cfp_fp": {
+  "columns": [
+   "index",
+   "is_same"
+  ],
+  "labels": "fade1ae077f591354f29eb5cd257549acfff30f121bd510c33c8c0f802188cdb",
+  "pixels": "4a481f72d608df747141368844846487aa3479925a4cb46cfeb8baac2d29b45e",
+  "rows": 14000
+ },
+ "facerec_val/cplfw": {
+  "columns": [
+   "index",
+   "is_same"
+  ],
+  "labels": "30e476570ff038ec22bdd40bb1680c4ce7f1b6c47a189d0cdbbcf25b82a7dd9c",
+  "pixels": "e070fabcf3597d03aa425db8a075f4c7a7bbc4dd1b2d2032998b0a669be6a528",
+  "rows": 12000
+ },
+ "facerec_val/lfw": {
+  "columns": [
+   "index",
+   "is_same"
+  ],
+  "labels": "83407cddf5b3be07123748aaa7d047a05c6602230424448da53b272748dbf819",
+  "pixels": "07a63066ccb82f1d1242c55ea2bd7e5fe8442c02c5f329f0f9e78352ba358d6c",
+  "rows": 12000
+ },
+ "ltcc_test": {
+  "columns": [
+   "index",
+   "path",
+   "pid",
+   "camid",
+   "clothes_id"
+  ],
+  "labels": "a2abeea1d0db36daca3f8348bb1d6e2983f5011fdaed8a69d88895c3675b341b",
+  "meta": "c58f473f29902d496dfdbfaff63af6bc26ba9dc649e6ec94b2bf24ae845d0a36",
+  "pixels": "d44467213b3ea4a0706b2577db66089b7207da6a7c17b6c3046671e6e3e0f5a2",
+  "rows": 7543
+ },
+ "market_1501_test": {
+  "columns": [
+   "index",
+   "path",
+   "pid",
+   "camid",
+   "clothes_id"
+  ],
+  "labels": "a117311f1b44aa138ee49d43526fba75da29fb94bdafc1ac2d4311992baec338",
+  "meta": "b22632d1bb57b5644f1afc4bc88ec0924ef6c2b5f147b771ba3bd593dd04b72f",
+  "pixels": "e2a8fb71cf3d64af00dfaffb709fadc48431a3484758eb534f0cebd0fbd3de3c",
+  "rows": 19281
+ },
+ "msmt17_test": {
+  "columns": [
+   "index",
+   "path",
+   "pid",
+   "camid",
+   "clothes_id"
+  ],
+  "labels": "3c8dde0f240dbc809121bb766a3ab2e4b99a1cf837f006094e3ac2b4ae2ffa67",
+  "meta": "f0d77e46c6ce0c7577a17d31320b9446fb709dca44ee0bdae2fad2edda7ef97c",
+  "pixels": "9a8970b065f3e92808dc0aad8eb5c34e9b800ca782fef21c366b516315c20b1b",
+  "rows": 93820
+ },
+ "prcc_test": {
+  "columns": [
+   "index",
+   "path",
+   "pid",
+   "camid",
+   "clothes_id"
+  ],
+  "labels": "eaa9c2c1f1a628afeae3349bb538ab82ca488e1f2b7b2c601ac571cd91890348",
+  "meta": "667811db28bb77184ba54b3428c3c4e1a9598971fdb54bd5b77fefc140d77a62",
+  "pixels": "af7f0104c2967c286d5a94926f8d628c72cda665ca4ae6b10e6d59519aac89b1",
+  "rows": 10800
+ },
+ "webbody_test/webbody_test_25": {
+  "columns": [
+   "index",
+   "path",
+   "pid",
+   "camid",
+   "clothes_id"
+  ],
+  "labels": "7313f5a58d3832f4e54533574f0606943437a95dfdf70c89301646b2037734aa",
+  "meta": "b5135edade3d12450c6b368dab001be868e9c44b01666ff3fbee4902f54ad6ef",
+  "pixels": "7c4f8adaccd49f054f9deb10690844a10ee574b6a6d02bffb4298cc8c3882707",
+  "rows": 96624
+ }
+}

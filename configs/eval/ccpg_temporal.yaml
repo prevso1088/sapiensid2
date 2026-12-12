@@ -1,0 +1,5 @@
+# CCPG (RGB, OpenGait *-aligned-rgbs.pkl layout, test subjects 100-199) with the K-SAH temporal head (Tab. 1).
+model_config: configs/model/sapiensid2_temporal.yaml
+emulate_ranks: 1   # TODO: set to the GPU count of the run behind Tab. 1 (unknown)
+evaluations:
+  ccpg_video_model_test: {path: '${data_root}/CCPG-end2end-pkl-pad_and_resize', evaluation_type: body_ccpg_video_model, color_space: RGB, batch_size: 32, num_workers: 4}

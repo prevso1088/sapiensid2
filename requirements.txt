@@ -1,0 +1,21 @@
+# Versions used to produce the reference results (Python 3.10). Newer versions are likely fine.
+torch==2.9.1
+torchvision==0.24.1
+timm==0.9.7
+numpy==1.24.4
+scipy==1.8.1
+scikit-learn==1.7.2
+scikit-image==0.22.0
+opencv-python==4.11.0.86
+pillow
+omegaconf==2.3.0
+safetensors==0.6.2
+datasets==2.14.5
+transformers==4.33.0
+huggingface_hub==0.36.0
+einops==0.6.1
+easydict
+pandas
+matplotlib
+tqdm
+pytest

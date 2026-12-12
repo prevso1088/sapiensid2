@@ -1,0 +1,7 @@
+# CCVID with the K-SAH temporal head (Tab. 1/4). One track per forward pass. The paper numbers come from a
+# 3-process run; emulate_ranks: 3 reproduces its random streams.
+# The original runs capped tracks at 128 frames (VIDEO_EVAL_MAX_FRAMES=128).
+model_config: configs/model/sapiensid2_temporal.yaml
+emulate_ranks: 3
+evaluations:
+  ccvid_vid_video_model_test: {path: '${data_root}/ccvid_vid_test', evaluation_type: body_ccvid_video_model, color_space: RGB, batch_size: 32, num_workers: 4}

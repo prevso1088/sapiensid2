@@ -1,0 +1,15 @@
+# Frozen keypoint aligner: OpenPose body (17 COCO-order keypoints) + MobileNetV4 face-landmark detector (5 points).
+name: keypoint_predictor
+use_yolo: false
+use_openpose: true
+# OpenPose body weights: CMU OpenPose licence (non-commercial research only, no redistribution).
+# Downloaded at runtime from Hugging Face, pinned to a revision. Set openpose_weights to use a local copy.
+openpose_hf_repo: lllyasviel/Annotators
+openpose_hf_filename: body_pose_model.pth
+openpose_hf_revision: 982e7edaec38759d914a963c48c4726685de7d96
+openpose_weights: ''
+face_detector: dfa_mobilenetv4
+face_detector_weights: ${weights_dir}/aligner/dfa_mobilenetv4_medium.pth
+faceness_threshold: 0.5
+use_aligned_face_template: false
+use_cache: true

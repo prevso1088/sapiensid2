@@ -1,0 +1,7 @@
+The CCPG evaluation protocol in this folder (evaluate.py, metric.py) is ported from OpenGait
+(https://github.com/ShiqiYu/OpenGait, commit f754f6f3831e9f83bb28f4e2f63dd43d8bcf9dc4,
+opengait/evaluation/evaluator.py: evaluate_CCPG, evaluate_many, de_diag; cuda_dist).
+
+OpenGait does not ship a LICENSE file. Its README states that the code is only to be used for academic
+purposes and may not be used for anything that might be considered commercial use. The same restriction
+applies to this folder, independently of the licence of the rest of this repository.
